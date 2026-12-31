@@ -1,0 +1,19 @@
+# Dependencies & Build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+.octo-tokens.json
+credentials/
+*.pem
+service-account*.json
+
+# Logs & OS
+logs/
+*.log
+.DS_Store
+Thumbs.db

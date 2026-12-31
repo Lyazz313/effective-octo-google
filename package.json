@@ -1,0 +1,45 @@
+{
+  "name": "effective-google-octo",
+  "version": "1.0.0",
+  "description": "SDK modular dan CLI berbasis Node.js & TypeScript untuk integrasi terpadu Google Workspace (Drive, Sheets, Gmail, dan Calendar) tanpa dependensi runtime eksternal.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "octo": "./dist/cli.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"tests/*.test.ts\"",
+    "cli": "node dist/cli.js",
+    "dev": "node src/cli.ts",
+    "demo": "node dist/cli.js digest --demo"
+  },
+  "keywords": [
+    "google-workspace",
+    "google-drive",
+    "google-sheets",
+    "gmail",
+    "google-calendar",
+    "typescript",
+    "cli",
+    "sdk",
+    "oauth2",
+    "automation"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
